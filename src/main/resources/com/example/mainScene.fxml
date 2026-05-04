@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.Pane?>
 
 
-<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" />
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
+   <children>
+      <ListView fx:id="list" layoutX="77.0" layoutY="50.0" prefHeight="200.0" prefWidth="200.0" />
+      <TextField fx:id="fruitField" layoutX="77.0" layoutY="282.0" prefHeight="25.0" prefWidth="200.0" />
+      <Label layoutX="77.0" layoutY="265.0" text="Új gyümölcs" />
+      <Button fx:id="addButton" layoutX="77.0" layoutY="320.0" mnemonicParsing="false" text="Hozzáadás" />
+      <Label layoutX="77.0" layoutY="26.0" text="Gyümölcsök" />
+      <Button fx:id="delButton" layoutX="240.0" layoutY="320.0" mnemonicParsing="false" text="Törlés" />
+      <Button fx:id="saveButton" layoutX="160.0" layoutY="320.0" mnemonicParsing="false" text="Módosítás" />
+   </children>
+</Pane>
